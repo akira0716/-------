@@ -1,0 +1,41 @@
+[
+    {
+        "id": "1",
+        "title": "E-Commerce API",
+        "description": "A scalable RESTful API for a high-traffic e-commerce platform. Built with performance and security in mind.",
+        "image": "https://placehold.co/600x400/161b22/2ea043?text=API+Architecture",
+        "techStack": [
+            "Go",
+            "Gin",
+            "PostgreSQL",
+            "Redis",
+            "Docker"
+        ],
+        "link": "#"
+    },
+    {
+        "id": "2",
+        "title": "Inventory Management System",
+        "description": "Internal tool for tracking stock levels across multiple warehouses. Features real-time updates and reporting.",
+        "image": "https://placehold.co/600x400/161b22/58a6ff?text=Dashboard+UI",
+        "techStack": [
+            "React",
+            "TypeScript",
+            "Node.js",
+            "GraphQL"
+        ],
+        "link": "#"
+    },
+    {
+        "id": "3",
+        "title": "Log Aggregation Service",
+        "description": "Microservice for collecting and analyzing application logs. Handles millions of events per day.",
+        "image": "https://placehold.co/600x400/161b22/d29922?text=Log+Service",
+        "techStack": [
+            "Rust",
+            "Kafka",
+            "Elasticsearch"
+        ],
+        "link": "#"
+    }
+]

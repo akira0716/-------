@@ -1,0 +1,45 @@
+---
+import '../styles/global.css';
+
+interface Props {
+	title: string;
+}
+
+const { title } = Astro.props;
+---
+
+<!doctype html>
+<html lang="ja" class="dark">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="description" content="System Engineer Portfolio" />
+		<meta name="viewport" content="width=device-width" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<meta name="generator" content={Astro.generator} />
+		<title>{title}</title>
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+	</head>
+	<body class="bg-terminal-black text-terminal-light min-h-screen flex flex-col selection:bg-terminal-green selection:text-terminal-black">
+		<div class="fixed inset-0 pointer-events-none z-50 bg-[radial-gradient(circle_at_center,rgba(46,160,67,0.05)_0%,transparent_70%)]"></div>
+		<header class="border-b border-terminal-gray bg-terminal-dark/80 backdrop-blur-sm sticky top-0 z-40">
+			<nav class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+				<a href="/" class="font-mono font-bold text-xl text-terminal-green hover:text-terminal-blue transition-colors">
+					&lt;System /&gt;
+				</a>
+				<div class="flex gap-6 font-mono text-sm">
+					<a href="#about" class="hover:text-terminal-green transition-colors">./about</a>
+					<a href="#skills" class="hover:text-terminal-green transition-colors">./skills</a>
+					<a href="#works" class="hover:text-terminal-green transition-colors">./works</a>
+				</div>
+			</nav>
+		</header>
+		<main class="flex-1 w-full max-w-6xl mx-auto px-4 py-8 relative z-10">
+			<slot />
+		</main>
+		<footer class="border-t border-terminal-gray py-8 text-center text-terminal-gray font-mono text-sm">
+			<p>© {new Date().getFullYear()} System Engineer Portfolio. All systems operational.</p>
+		</footer>
+	</body>
+</html>
